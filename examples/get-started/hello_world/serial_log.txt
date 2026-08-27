@@ -1,0 +1,125 @@
+Note: The tool simplified the command to ` bash -lc "echo 'Showing CSV head:'; head -n 20 examples/get-started/hello_world/adc_signal.csv || echo 'CSV not found'"`, and this is the output of running that command instead:
+
+
+[... PREVIOUS OUTPUT TRUNCATED ...]
+
+: Too far!
+
+=== 적외선 센서 값 ===
+ADC Raw Value: 90 (0-4095)
+Voltage: 0.07 V
+Distance (raw): 176.76 cm
+Distance (corrected): 176.76 cm
+Samples: 10 (window=10)
+Mean(corrected): 197.40 cm, Variance: 2759.143
+Status: Too far!
+
+=== 적외선 센서 값 ===
+ADC Raw Value: 81 (0-4095)
+Voltage: 0.07 V
+Distance (raw): 193.71 cm
+Distance (corrected): 193.71 cm
+Samples: 10 (window=10)
+Mean(corrected): 189.64 cm, Variance: 2155.081
+Status: Too far!
+
+=== 적외선 센서 값 ===
+ADC Raw Value: 71 (0-4095)
+Voltage: 0.06 V
+Distance (raw): 217.23 cm
+Distance (corrected): 217.23 cm
+Samples: 10 (window=10)
+Mean(corrected): 185.85 cm, Variance: 1787.318
+Status: Too far!
+
+=== 적외선 센서 값 ===
+ADC Raw Value: 71 (0-4095)
+Voltage: 0.06 V
+Distance (raw): 217.23 cm
+Distance (corrected): 217.23 cm
+Samples: 10 (window=10)
+Mean(corrected): 198.38 cm, Variance: 845.611
+Status: Too far!
+
+=== 적외선 센서 값 ===
+ADC Raw Value: 76 (0-4095)
+Voltage: 0.06 V
+Distance (raw): 204.75 cm
+Distance (corrected): 204.75 cm
+Samples: 10 (window=10)
+Mean(corrected): 204.24 cm, Variance: 542.434
+Status: Too far!
+
+=== 적외선 센서 값 ===
+ADC Raw Value: 89 (0-4095)
+Voltage: 0.07 V
+Distance (raw): 178.48 cm
+Distance (corrected): 178.48 cm
+Samples: 10 (window=10)
+Mean(corrected): 198.95 cm, Variance: 506.581
+Status: Too far!
+
+=== 적외선 센서 값 ===
+ADC Raw Value: 61 (0-4095)
+Voltage: 0.05 V
+Distance (raw): 247.89 cm
+Distance (corrected): 247.89 cm
+Samples: 10 (window=10)
+Mean(corrected): 206.39 cm, Variance: 625.434
+Status: Too far!
+
+=== 적외선 센서 값 ===
+ADC Raw Value: 98 (0-4095)
+Voltage: 0.08 V
+Distance (raw): 164.14 cm
+Distance (corrected): 164.14 cm
+Samples: 10 (window=10)
+Mean(corrected): 200.81 cm, Variance: 754.523
+Status: Too far!
+
+=== 적외선 센서 값 ===
+ADC Raw Value: 70 (0-4095)
+Voltage: 0.06 V
+Distance (raw): 219.93 cm
+Distance (corrected): 219.93 cm
+Samples: 10 (window=10)
+Mean(corrected): 199.03 cm, Variance: 651.446
+Status: Too far!
+
+=== 적외선 센서 값 ===
+ADC Raw Value: 83 (0-4095)
+Voltage: 0.07 V
+Distance (raw): 189.65 cm
+Distance (corrected): 189.65 cm
+Samples: 10 (window=10)
+Mean(corrected): 200.98 cm, Variance: 573.319
+Status: Too far!
+
+=== 적외선 센서 값 ===
+ADC Raw Value: 57 (0-4095)
+Voltage: 0.05 V
+Distance (raw): 262.95 cm
+Distance (corrected): 262.95 cm
+Samples: 10 (window=10)
+Mean(corrected): 209.60 cm, Variance: 824.379
+Status: Too far!
+
+=== 적외선 센서 값 ===
+ADC Raw Value: 80 (0-4095)
+Voltage: 0.06 V
+Distance (raw): 195.82 cm
+Distance (corrected): 195.82 cm
+Samples: 10 (window=10)
+Mean(corrected): 209.81 cm, Variance: 818.095
+Status: Too far!
+
+=== 적외선 센서 값 ===
+ADC Raw Value: 325 (0-4095)
+Voltage: 0.26 V
+Distance (raw): 57.87 cm
+Distance (corrected): 57.87 cm
+Samples: 10 (window=10)
+Mean(corrected): 193.87 cm, Variance: 2867.031
+Status: OK (>40cm, less reliable)
+
+[... TRUNCATED ...]
